@@ -14,10 +14,17 @@ export type Topic = {
 
 export const TOPICS: Topic[] = [
   {
-    tag: 'agentic-frontend',
-    label: 'Agentic Frontend',
+    tag: 'backend',
+    label: 'Advanced Backend',
     description:
-      'UI plans, streaming UI, agent-owned interfaces — what I am learning right now, in public.',
+      'Concurrency, transactions, idempotency, queues. What I am learning right now, in public.',
+    pinned: true,
+  },
+  {
+    tag: 'system-design',
+    label: 'System Design',
+    description:
+      'Scaling, load balancing, caching, storage engines. The why behind the architecture.',
     pinned: true,
   },
   {
