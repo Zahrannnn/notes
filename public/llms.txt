@@ -1,0 +1,34 @@
+# notes.mzahran.tech — Engineering Notes by Mohamed Osama Zahran
+
+> Engineering notes by Mohamed Osama Zahran: real production incidents, root causes, and fixes — CSS mechanics, Next.js performance, open source. English and Arabic (Egyptian colloquial). Every post is a real incident with actual numbers, never invented.
+
+Blog: https://notes.mzahran.tech
+Resume: https://resume.mzahran.tech
+Portfolio: https://mzahran.tech
+GitHub: https://github.com/Zahrannnn
+Email: info@mzahran.tech
+
+## Posts
+
+### 800ms to 50ms: what PPR actually changed (EN)
+- URL: https://notes.mzahran.tech/posts/2026-09-09-nextjs-ppr-ttfb
+- First instinct: cache the API harder. The TTFB didn't move. The page never needed to be built at request time. Next.js Partial Prerendering investigation with real timing numbers.
+- Tags: nextjs, performance, ppr, streaming
+
+### من 800ms لأقل من 50ms.. اللي PPR غيّره فعلًا (AR)
+- URL: https://notes.mzahran.tech/posts/2026-09-09-nextjs-ppr-ttfb-ar
+- النسخة العربية من نفس التحقيق: ليه الـ caching ما حلش المشكلة، وإيه اللي PPR غيّره فعلًا.
+- Tags: nextjs, performance, ppr, streaming
+
+### The line-clamp that wasn't: debugging a CSS bug in shadcn/ui (EN)
+- URL: https://notes.mzahran.tech/posts/2026-09-09-shadcn-select-overflow
+- A dead Tailwind utility, a flexbox min-width:auto trap, and how compiling the exact class strings proved the root cause before writing the fix. Tied to shadcn/ui issue #8157.
+- Tags: css, tailwind, shadcn, debugging, flexbox
+
+### الـ line-clamp اللي كانش: تشخيص bug في shadcn/ui (AR)
+- URL: https://notes.mzahran.tech/posts/2026-09-09-shadcn-select-overflow-ar
+- النسخة العربية: utility ميت، فخ min-width:auto في flexbox، وإزاية أثبتّ السبب الجذري قبل ما أكتب الحل.
+- Tags: css, tailwind, shadcn, debugging, flexbox
+
+## About the author
+Mohamed Osama Zahran — Full Stack Engineer at RICOH Europe shipping six production enterprise systems in parallel; founder of Nuvayro (software solutions studio); open-source contributor to shadcn/ui. Writes in English on the blog, posts in Egyptian colloquial Arabic on LinkedIn. Machine-readable resume: https://resume.mzahran.tech/resume.json

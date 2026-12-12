@@ -1,0 +1,55 @@
+{
+  "$schema": "https://jsonschema.org/profile",
+  "name": "notes.mzahran.tech",
+  "type": "blog",
+  "author": {
+    "name": "Mohamed Osama Zahran",
+    "role": "Full Stack Engineer",
+    "employer": "RICOH Europe",
+    "studio": "Nuvayro — Software Solutions (founder)",
+    "resume": "https://resume.mzahran.tech/resume.json",
+    "portfolio": "https://mzahran.tech",
+    "github": "https://github.com/Zahrannnn",
+    "email": "info@mzahran.tech"
+  },
+  "location": "Cairo, Egypt",
+  "timezone": "Africa/Cairo",
+  "website": "https://notes.mzahran.tech",
+  "summary": "Engineering notes by Mohamed Osama Zahran: real production incidents with root causes and actual numbers. CSS mechanics, Next.js performance, open source. Posts ship in English and Arabic (Egyptian colloquial) as slug pairs; Arabic renders RTL.",
+  "canonicalUrls": {
+    "llmsTxt": "https://notes.mzahran.tech/llms.txt",
+    "sitemap": "https://notes.mzahran.tech/sitemap.xml",
+    "authorResumeJson": "https://resume.mzahran.tech/resume.json"
+  },
+  "posts": [
+    {
+      "slug": "2026-09-09-nextjs-ppr-ttfb",
+      "lang": "en",
+      "title": "800ms to 50ms: what PPR actually changed",
+      "url": "https://notes.mzahran.tech/posts/2026-09-09-nextjs-ppr-ttfb",
+      "tags": ["nextjs", "performance", "ppr", "streaming"]
+    },
+    {
+      "slug": "2026-09-09-nextjs-ppr-ttfb-ar",
+      "lang": "ar",
+      "title": "من 800ms لأقل من 50ms.. اللي PPR غيّره فعلًا",
+      "url": "https://notes.mzahran.tech/posts/2026-09-09-nextjs-ppr-ttfb-ar",
+      "tags": ["nextjs", "performance", "ppr", "streaming"]
+    },
+    {
+      "slug": "2026-09-09-shadcn-select-overflow",
+      "lang": "en",
+      "title": "The line-clamp that wasn't: debugging a CSS bug in shadcn/ui",
+      "url": "https://notes.mzahran.tech/posts/2026-09-09-shadcn-select-overflow",
+      "tags": ["css", "tailwind", "shadcn", "debugging", "flexbox"]
+    },
+    {
+      "slug": "2026-09-09-shadcn-select-overflow-ar",
+      "lang": "ar",
+      "title": "الـ line-clamp اللي كانش: تشخيص bug في shadcn/ui",
+      "url": "https://notes.mzahran.tech/posts/2026-09-09-shadcn-select-overflow-ar",
+      "tags": ["css", "tailwind", "shadcn", "debugging", "flexbox"]
+    }
+  ],
+  "languages": ["en", "ar"]
+}

@@ -5,6 +5,14 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Engineering notes by Mohamed Osama Zahran: CSS mechanics, open source, building in public. English and Arabic." />
+    <link rel="canonical" href="https://notes.mzahran.tech/" />
+    <meta property="og:title" content="notes.mzahran.tech: Engineering notes" />
+    <meta property="og:description" content="Real debugging stories with root causes and actual numbers. CSS mechanics, Next.js performance, open source. English and Arabic." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://notes.mzahran.tech/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="notes.mzahran.tech: Engineering notes" />
+    <meta name="twitter:description" content="Real debugging stories with root causes and actual numbers. English and Arabic." />
     <link rel="me" href="https://resume.mzahran.tech" />
     <link rel="me" href="https://mzahran.tech" />
     <title>notes.mzahran.tech: Engineering notes</title>
@@ -21,7 +29,23 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- GEO content shell: visible to crawlers that do not run JS. React replaces
+         this node on mount. Styling is inline so it renders before any CSS loads;
+         quiet colors per DESIGN.md (editor-adjacent, typography-led). -->
+    <div id="root">
+      <main style="max-width:72ch;margin:0 auto;padding:48px 20px;font-family:ui-sans-serif,system-ui,sans-serif;background:#0b0f14;color:#d6deea;min-height:100vh;">
+        <p style="color:#cfa355;font-size:13px;letter-spacing:0.08em;margin:0 0 8px;">notes.mzahran.tech</p>
+        <h1 style="font-size:28px;line-height:1.2;margin:0 0 12px;color:#eef2f8;">Engineering notes by Mohamed Osama Zahran</h1>
+        <p style="line-height:1.6;margin:0 0 28px;">Real debugging stories from production: the root cause, the mechanism, and the fix. Every number is real. Posts ship in English and Arabic.</p>
+        <h2 style="font-size:20px;color:#eef2f8;margin:0 0 8px;">800ms to 50ms: what PPR actually changed</h2>
+        <p style="line-height:1.6;margin:0 0 4px;">First instinct: cache the API harder. The TTFB didn't move. The page never needed to be built at request time.</p>
+        <p style="margin:0 0 24px;"><a href="/posts/2026-09-09-nextjs-ppr-ttfb" style="color:#cfa355;">Read the post (EN)</a> · <a href="/posts/2026-09-09-nextjs-ppr-ttfb-ar" style="color:#cfa355;">النسخة العربية</a></p>
+        <h2 style="font-size:20px;color:#eef2f8;margin:0 0 8px;">The line-clamp that wasn't: debugging a CSS bug in shadcn/ui</h2>
+        <p style="line-height:1.6;margin:0 0 4px;">A dead Tailwind utility, a flexbox min-width:auto trap, and how compiling the exact class strings proved the root cause before writing the fix.</p>
+        <p style="margin:0 0 24px;"><a href="/posts/2026-09-09-shadcn-select-overflow" style="color:#cfa355;">Read the post (EN)</a> · <a href="/posts/2026-09-09-shadcn-select-overflow-ar" style="color:#cfa355;">النسخة العربية</a></p>
+        <p style="line-height:1.6;color:#8b96a5;">About the author: Full Stack Engineer at RICOH Europe, founder of Nuvayro, contributor to shadcn/ui. Machine-readable resume at <a href="https://resume.mzahran.tech" style="color:#cfa355;">resume.mzahran.tech</a>.</p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
